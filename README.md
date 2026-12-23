@@ -94,6 +94,7 @@ sentrix/
 │   ├── architecture/         # System design diagrams and specs
 │   └── security/             # Threat models and compliance documentation
 ├── .env.example              # Environment variable template (placeholders only)
+├── .gitattributes            # Cross-platform line-ending normalization rules
 ├── .gitignore                # Global source control exclusion rules
 └── README.md                 # Primary project manifest (this file)
 ```
@@ -106,7 +107,7 @@ Progress across the 17 core implementation phases:
 
 - [x] **Phase 1: Requirements Analysis & System Architecture**
 - [x] **Phase 2: Repository Structure & Environment Baseline**
-- [ ] **Phase 3: Networking, Linux, Git, & Security Foundations**
+- [x] **Phase 3: Networking, Linux, Git, & Security Foundations**
 - [ ] **Phase 4: Frontend Foundations (Next.js, TypeScript, Tailwind)**
 - [ ] **Phase 5: Backend Foundations (FastAPI, Async Python, Pydantic, REST)**
 - [ ] **Phase 6: PostgreSQL & Database Architecture (SQLAlchemy, Alembic)**
